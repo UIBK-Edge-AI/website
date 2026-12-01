@@ -14,6 +14,8 @@ acknowledgments_image: "stiftung_edgeai.svg"
 
 # Carousel images
 carousel_images:
+  - image: "edgeai_innDay_2026.jpeg"
+    caption: "Edge AI at InnDay - 2026"
   - image: "LNDF.jpeg"
     caption: "Edge AI particpates Lange Nacht der Forschung 2026"
   - image: "sommerfest_2026.jpeg"
